@@ -1,0 +1,1241 @@
+{
+  "amlodipine": {
+    "name": "Amlodipine",
+    "class": "Calcium Channel Blocker (dihydropyridine)",
+    "route": "Oral",
+    "standard_dose": "5–10 mg once daily",
+    "indication": "Hypertension, stable angina, vasospastic angina. First-line agent for isolated systolic hypertension in elderly patients.",
+    "contraindications": [
+      { "type": "absolute", "text": "Cardiogenic shock" },
+      { "type": "absolute", "text": "Severe aortic stenosis" },
+      { "type": "caution", "text": "Hepatic impairment — reduce dose to 2.5mg" },
+      { "type": "caution", "text": "Heart failure with reduced ejection fraction" }
+    ],
+    "side_effects": ["Peripheral oedema", "Flushing", "Headache", "Palpitations", "Dizziness", "Nausea", "Ankle swelling"],
+    "interactions": [
+      { "type": "ok", "drug": "Amlodipine + Aspirin", "body": "No clinically significant interaction. Safe to co-prescribe." },
+      { "type": "warn", "drug": "Amlodipine + Simvastatin", "body": "Amlodipine inhibits CYP3A4 — may increase simvastatin levels raising myopathy risk. Limit simvastatin to 20mg/day or switch to rosuvastatin." },
+      { "type": "warn", "drug": "Amlodipine + Tacrolimus", "body": "May increase tacrolimus blood levels. Monitor levels closely." }
+    ]
+  },
+  "aspirin": {
+    "name": "Aspirin",
+    "class": "Antiplatelet / NSAID",
+    "route": "Oral",
+    "standard_dose": "75mg once daily (antiplatelet) / 300mg stat (ACS)",
+    "indication": "Antiplatelet therapy in cardiovascular disease, acute MI (300mg loading), stroke prevention.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active peptic ulcer disease" },
+      { "type": "absolute", "text": "Haemophilia or bleeding disorders" },
+      { "type": "absolute", "text": "Children under 16 (Reye's syndrome risk)" },
+      { "type": "caution", "text": "Renal impairment — avoid if GFR <10" },
+      { "type": "caution", "text": "Asthma — aspirin-sensitive asthma exists" }
+    ],
+    "side_effects": ["GI irritation", "GI bleeding", "Tinnitus (overdose)", "Bruising", "Prolonged bleeding time"],
+    "interactions": [
+      { "type": "warn", "drug": "Aspirin + Warfarin", "body": "Increased bleeding risk. Use with caution and monitor INR closely." },
+      { "type": "warn", "drug": "Aspirin + Ibuprofen", "body": "Ibuprofen may antagonise the antiplatelet effect of aspirin. Avoid regular combined use." },
+      { "type": "danger", "drug": "Aspirin + Methotrexate", "body": "Aspirin reduces methotrexate excretion — risk of methotrexate toxicity. Avoid combination." }
+    ]
+  },
+  "metformin": {
+    "name": "Metformin",
+    "class": "Biguanide (antidiabetic)",
+    "route": "Oral",
+    "standard_dose": "500mg–1g twice daily with meals (max 2g/day)",
+    "indication": "Type 2 diabetes mellitus — first-line agent. Also used in polycystic ovary syndrome (PCOS).",
+    "contraindications": [
+      { "type": "absolute", "text": "eGFR < 30 ml/min (risk of lactic acidosis)" },
+      { "type": "absolute", "text": "Acute kidney injury" },
+      { "type": "absolute", "text": "IV contrast dye administration — withhold 48hrs" },
+      { "type": "caution", "text": "eGFR 30–45 — use with caution, reduce dose" },
+      { "type": "caution", "text": "Excessive alcohol use" }
+    ],
+    "side_effects": ["Nausea", "Diarrhoea", "Abdominal discomfort", "Metallic taste", "Lactic acidosis (rare)", "Vitamin B12 deficiency (long-term)"],
+    "interactions": [
+      { "type": "warn", "drug": "Metformin + Alcohol", "body": "Increased risk of lactic acidosis. Advise patient to limit alcohol." },
+      { "type": "warn", "drug": "Metformin + IV Contrast", "body": "Withhold metformin before and 48 hours after IV contrast. Risk of acute kidney injury and lactic acidosis." },
+      { "type": "ok", "drug": "Metformin + Aspirin", "body": "No significant interaction. Safe to co-prescribe." }
+    ]
+  },
+  "paracetamol": {
+    "name": "Paracetamol",
+    "class": "Analgesic / Antipyretic",
+    "route": "Oral / IV / PR",
+    "standard_dose": "500mg–1g every 4–6 hours (max 4g/day in adults)",
+    "indication": "Mild to moderate pain, fever. First-line analgesic in most patients including pregnancy.",
+    "contraindications": [
+      { "type": "absolute", "text": "Severe hepatic impairment / active liver disease" },
+      { "type": "caution", "text": "Chronic alcohol use — lower maximum dose (2g/day)" },
+      { "type": "caution", "text": "Low body weight <50kg — reduce dose" }
+    ],
+    "side_effects": ["Generally very well tolerated", "Hepatotoxicity in overdose", "Rare: rash, thrombocytopenia"],
+    "interactions": [
+      { "type": "warn", "drug": "Paracetamol + Warfarin", "body": "Regular high-dose paracetamol may enhance anticoagulant effect. Monitor INR if using regularly." },
+      { "type": "danger", "drug": "Paracetamol overdose", "body": "Overdose causes severe hepatotoxicity. Treat with IV N-acetylcysteine urgently. Use Rumack-Matthew nomogram." },
+      { "type": "ok", "drug": "Paracetamol + Ibuprofen", "body": "Safe to alternate for better pain control. Different mechanisms of action." }
+    ]
+  },
+  "amoxicillin": {
+    "name": "Amoxicillin",
+    "class": "Penicillin-class antibiotic (aminopenicillin)",
+    "route": "Oral / IV",
+    "standard_dose": "250–500mg three times daily (oral) / 500mg–1g TDS IV",
+    "indication": "Community-acquired pneumonia, UTI, sinusitis, otitis media, H. pylori eradication (with clarithromycin + PPI).",
+    "contraindications": [
+      { "type": "absolute", "text": "Penicillin allergy — risk of anaphylaxis" },
+      { "type": "absolute", "text": "History of amoxicillin-associated jaundice or hepatic dysfunction" },
+      { "type": "caution", "text": "Renal impairment — reduce dose if eGFR <30" },
+      { "type": "caution", "text": "Cephalosporin allergy — 1-2% cross-reactivity risk" }
+    ],
+    "side_effects": ["Diarrhoea", "Nausea", "Rash", "Urticaria", "Anaphylaxis (rare)", "C. difficile colitis"],
+    "interactions": [
+      { "type": "warn", "drug": "Amoxicillin + Warfarin", "body": "May increase anticoagulant effect. Monitor INR during and after course." },
+      { "type": "warn", "drug": "Amoxicillin + Methotrexate", "body": "Penicillins reduce methotrexate excretion — toxicity risk. Monitor closely." },
+      { "type": "ok", "drug": "Amoxicillin + Paracetamol", "body": "No significant interaction. Safe to use together." }
+    ]
+  },
+  "telmisartan": {
+    "name": "Telmisartan",
+    "class": "Angiotensin II Receptor Blocker (ARB)",
+    "route": "Oral",
+    "standard_dose": "40–80 mg once daily",
+    "indication": "Hypertension, cardiovascular prevention in high-risk patients. Highly preferred in India due to longest half-life among ARBs and metabolic neutrality.",
+    "contraindications": [
+      { "type": "absolute", "text": "Pregnancy (teratogenic)" },
+      { "type": "absolute", "text": "Bilateral renal artery stenosis" },
+      { "type": "absolute", "text": "Severe hepatic impairment" },
+      { "type": "caution", "text": "Renal impairment — monitor potassium and creatinine" },
+      { "type": "caution", "text": "Hyperkalaemia" }
+    ],
+    "side_effects": ["Dizziness", "Hyperkalaemia", "Hypotension", "Renal impairment", "Fatigue", "Back pain"],
+    "interactions": [
+      { "type": "warn", "drug": "Telmisartan + Potassium-sparing diuretics (e.g., Spironolactone)", "body": "High risk of severe hyperkalaemia. Monitor potassium levels closely." },
+      { "type": "danger", "drug": "Telmisartan + Aliskiren", "body": "Avoid combination in patients with diabetes or renal impairment (eGFR <60). Risk of severe hypotension, hyperkalaemia, and renal decline." },
+      { "type": "ok", "drug": "Telmisartan + Amlodipine", "body": "Synergistic antihypertensive effect. Very common and safe combination in India." }
+    ]
+  },
+  "atorvastatin": {
+    "name": "Atorvastatin",
+    "class": "Statin (HMG-CoA reductase inhibitor)",
+    "route": "Oral",
+    "standard_dose": "10–80 mg once daily (usually taken at night)",
+    "indication": "Hyperlipidaemia, primary prevention of cardiovascular events, secondary prevention post-MI/stroke.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active liver disease or unexplained persistent transaminase elevation" },
+      { "type": "absolute", "text": "Pregnancy and breastfeeding" },
+      { "type": "caution", "text": "History of liver disease" },
+      { "type": "caution", "text": "Hypothyroidism — may increase myopathy risk, correct first" },
+      { "type": "caution", "text": "Alcohol abuse" }
+    ],
+    "side_effects": ["Myalgia", "Arthralgia", "Headache", "Nausea", "Elevated liver transaminases", "Rhabdomyolysis (rare but serious)"],
+    "interactions": [
+      { "type": "danger", "drug": "Atorvastatin + Clarithromycin", "body": "Strong CYP3A4 inhibitor. Greatly increases statin levels and risk of rhabdomyolysis. Pause statin during macrolide course." },
+      { "type": "warn", "drug": "Atorvastatin + Grapefruit juice", "body": "Moderate CYP3A4 inhibitor. Large quantities can increase statin levels. Advise patients to limit intake." },
+      { "type": "ok", "drug": "Atorvastatin + Amlodipine", "body": "No clinically significant dose adjustment needed for atorvastatin (unlike simvastatin)." }
+    ]
+  },
+  "omeprazole": {
+    "name": "Omeprazole",
+    "class": "Proton Pump Inhibitor (PPI)",
+    "route": "Oral / IV",
+    "standard_dose": "20–40 mg once daily, 30 minutes before breakfast",
+    "indication": "Gastro-oesophageal reflux disease (GORD), peptic ulcer disease, H. pylori eradication (with antibiotics), NSAID-associated ulcer prophylaxis.",
+    "contraindications": [
+      { "type": "absolute", "text": "Co-administration with rilpivirine (reduces its absorption)" },
+      { "type": "absolute", "text": "Rare: hypersensitivity to PPIs" },
+      { "type": "caution", "text": "Prolonged use (>1 year) — risk of osteoporosis, B12 deficiency, hypomagnesaemia" },
+      { "type": "caution", "text": "Acute porphyria" }
+    ],
+    "side_effects": ["Headache", "Nausea", "Diarrhoea", "Abdominal pain", "Vitamin B12 deficiency (long-term)", "Increased fracture risk (long-term)", "C. difficile risk"],
+    "interactions": [
+      { "type": "warn", "drug": "Omeprazole + Clopidogrel", "body": "Omeprazole inhibits CYP2C19, potentially reducing the antiplatelet activation of clopidogrel. Prefer pantoprazole if needed." },
+      { "type": "warn", "drug": "Omeprazole + Methotrexate", "body": "PPIs can increase methotrexate levels. Avoid concomitant use during high-dose methotrexate therapy." },
+      { "type": "ok", "drug": "Omeprazole + Antacids", "body": "No direct interaction, but antacids can reduce PPI absorption. Space administration at least 2 hours apart." }
+    ]
+  },
+  "azithromycin": {
+    "name": "Azithromycin",
+    "class": "Macrolide antibiotic",
+    "route": "Oral / IV",
+    "standard_dose": "500 mg day 1, then 250 mg days 2–5 (standard pack) OR 500mg daily for 3 days",
+    "indication": "Respiratory tract infections, atypical pneumonia, ENT infections, skin and soft tissue infections, sexually transmitted infections.",
+    "contraindications": [
+      { "type": "absolute", "text": "Known hypersensitivity to macrolides" },
+      { "type": "absolute", "text": "History of cholestatic jaundice or hepatic dysfunction with prior azithromycin use" },
+      { "type": "caution", "text": "QT prolongation risk — avoid in patients with arrhythmias or on other QT-prolonging drugs" },
+      { "type": "caution", "text": "Myasthenia gravis — may exacerbate symptoms" },
+      { "type": "caution", "text": "Severe renal impairment" }
+    ],
+    "side_effects": ["Diarrhoea", "Nausea", "Abdominal pain", "Vomiting", "QT interval prolongation", "C. difficile colitis"],
+    "interactions": [
+      { "type": "warn", "drug": "Azithromycin + Warfarin", "body": "May enhance anticoagulant effect increasing bleeding risk. Monitor INR closely." },
+      { "type": "danger", "drug": "Azithromycin + Statins", "body": "Increases statin levels raising myopathy/rhabdomyolysis risk. Advise patient to hold statin during the 3-5 day antibiotic course." },
+      { "type": "warn", "drug": "Azithromycin + Antacids", "body": "Aluminium/magnesium antacids reduce azithromycin absorption. Space doses at least 2 hours apart." }
+    ]
+  },
+  "ibuprofen": {
+    "name": "Ibuprofen",
+    "class": "Non-Steroidal Anti-Inflammatory Drug (NSAID)",
+    "route": "Oral / Topical",
+    "standard_dose": "200–400 mg three to four times daily (max 1.2g/day OTC; 2.4g/day prescribed)",
+    "indication": "Mild to moderate pain (including dysmenorrhoea), inflammatory conditions (rheumatoid arthritis, osteoarthritis), fever.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active peptic ulcer disease or GI bleeding" },
+      { "type": "absolute", "text": "Severe heart failure" },
+      { "type": "absolute", "text": "Third trimester of pregnancy (premature ductus arteriosus closure)" },
+      { "type": "caution", "text": "Asthma — NSAID-exacerbated respiratory disease (NERD) is common" },
+      { "type": "caution", "text": "Renal impairment — NSAIDs cause afferent arteriolar vasoconstriction" },
+      { "type": "caution", "text": "Hypertension or cardiovascular disease — may worsen BP and fluid retention" }
+    ],
+    "side_effects": ["GI irritation/ulcers", "GI bleeding", "Nausea", "Dyspepsia", "Headache", "Renal impairment", "Fluid retention/hypertension"],
+    "interactions": [
+      { "type": "danger", "drug": "Ibuprofen + Methotrexate", "body": "NSAIDs significantly reduce methotrexate clearance, leading to severe, potentially fatal toxicity. Avoid combination." },
+      { "type": "warn", "drug": "Ibuprofen + Aspirin", "body": "Ibuprofen binds reversibly to COX-1 and may block aspirin's cardioprotective antiplatelet effect. Take aspirin at least 30 mins before ibuprofen." },
+      { "type": "warn", "drug": "Ibuprofen + ACE inhibitors/ARBs (e.g., Telmisartan)", "body": "Reduces antihypertensive effect and significantly increases risk of acute kidney injury, especially in elderly/dehydrated patients." }
+    ]
+  },
+  "levothyroxine": {
+    "name": "Levothyroxine",
+    "class": "Thyroid hormone replacement",
+    "route": "Oral / IV",
+    "standard_dose": "25–200 mcg once daily (titrated based on TSH levels)",
+    "indication": "Hypothyroidism (including Hashimoto's thyroiditis), thyroid cancer suppression therapy.",
+    "contraindications": [
+      { "type": "absolute", "text": "Untreated thyrotoxicosis" },
+      { "type": "absolute", "text": "Acute myocardial infarction (relative, treat thyroid later)" },
+      { "type": "caution", "text": "Adrenal insufficiency — must initiate glucocorticoid replacement BEFORE levothyroxine to precipitate adrenal crisis" },
+      { "type": "caution", "text": "Cardiovascular disease — start at very low dose (25mcg) to avoid triggering angina" },
+      { "type": "caution", "text": "Osteoporosis — avoid over-replacement" }
+    ],
+    "side_effects": ["Angina (if over-replaced)", "Palpitations", "Tachycardia", "Insomnia", "Headache", "Tremor", "Heat intolerance", "Weight loss"],
+    "interactions": [
+      { "type": "warn", "drug": "Levothyroxine + Iron/Calcium supplements", "body": "Cations bind to levothyroxine in the gut, severely reducing its absorption. Separate administration by at least 4 hours." },
+      { "type": "warn", "drug": "Levothyroxine + Omeprazole", "body": "PPIs alter gastric pH and can decrease levothyroxine absorption. Monitor TSH if starting/changing PPI." },
+      { "type": "ok", "drug": "Levothyroxine + Metformin", "body": "No negative interaction. Metformin may actually slightly decrease TSH levels in hypothyroid patients." }
+    ]
+  },
+  "cetirizine": {
+    "name": "Cetirizine",
+    "class": "Second-generation antihistamine (H1 receptor antagonist)",
+    "route": "Oral",
+    "standard_dose": "10 mg once daily",
+    "indication": "Allergic rhinitis (seasonal and perennial), chronic urticaria, allergic conjunctivitis.",
+    "contraindications": [
+      { "type": "absolute", "text": "Severe renal impairment (CrCl <10 ml/min) without dose adjustment" },
+      { "type": "caution", "text": "Epilepsy — may rarely lower seizure threshold" },
+      { "type": "caution", "text": "Renal impairment — reduce dose to 10mg on alternate days if CrCl 10-30" },
+      { "type": "caution", "text": "Alcohol or CNS depressant use" }
+    ],
+    "side_effects": ["Drowsiness (less than 1st gen, but still occurs)", "Fatigue", "Dry mouth", "Headache", "Dizziness"],
+    "interactions": [
+      { "type": "warn", "drug": "Cetirizine + Alcohol", "body": "Additive CNS depression. Advise patient to avoid or limit alcohol." },
+      { "type": "warn", "drug": "Cetirizine + CNS Depressants (e.g., Benzodiazepines)", "body": "Additive sedative effects. Use with caution." },
+      { "type": "ok", "drug": "Cetirizine + Paracetamol", "body": "No significant interaction. Safe and common combination for cold/flu symptoms." }
+    ]
+  },
+  "clopidogrel": {
+    "name": "Clopidogrel",
+    "class": "Antiplatelet (P2Y12 ADP receptor inhibitor)",
+    "route": "Oral",
+    "standard_dose": "75 mg once daily / 300–600 mg loading dose for ACS",
+    "indication": "Secondary prevention post-MI, ischemic stroke, or peripheral arterial disease. Dual antiplatelet therapy (DAPT) with aspirin post-coronary stenting.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active pathological bleeding (e.g., GI bleed)" },
+      { "type": "absolute", "text": "Severe hepatic impairment" },
+      { "type": "caution", "text": "Bleeding risk (e.g., recent surgery, trauma)" },
+      { "type": "caution", "text": "Surgery — stop 5–7 days pre-operatively" },
+      { "type": "caution", "text": "CYP2C19 poor metabolizers (common genetic variant in India) — reduced drug activation and efficacy" }
+    ],
+    "side_effects": ["Bleeding (GI, bruising, epistaxis)", "Diarrhoea", "Rash", "Abdominal pain", "Thrombotic Thrombocytopenic Purpura (TTP - rare)"],
+    "interactions": [
+      { "type": "danger", "drug": "Clopidogrel + Omeprazole", "body": "Omeprazole inhibits CYP2C19, blocking the activation of clopidogrel. Use pantoprazole instead if a PPI is clinically required." },
+      { "type": "warn", "drug": "Clopidogrel + Warfarin", "body": "Massively increases bleeding risk. Only use under strict specialist supervision (e.g., cardiology)." },
+      { "type": "ok", "drug": "Clopidogrel + Aspirin", "body": "Standard Dual Antiplatelet Therapy (DAPT) post-ACS or stenting. Increases bleeding risk compared to monotherapy, but benefit outweighs risk." }
+    ]
+  },
+  "glimepiride": {
+    "name": "Glimepiride",
+    "class": "Sulfonylurea (antidiabetic)",
+    "route": "Oral",
+    "standard_dose": "1–4 mg once daily with breakfast (max 8 mg/day)",
+    "indication": "Type 2 diabetes mellitus. Used as second-line alongside metformin, or first-line if metformin is contraindicated.",
+    "contraindications": [
+      { "type": "absolute", "text": "Type 1 diabetes mellitus" },
+      { "type": "absolute", "text": "Diabetic ketoacidosis" },
+      { "type": "absolute", "text": "Severe renal or hepatic impairment" },
+      { "type": "caution", "text": "Elderly patients — highly susceptible to severe, prolonged hypoglycaemia" },
+      { "type": "caution", "text": "Irregular meals or skipping meals" }
+    ],
+    "side_effects": ["Hypoglycaemia", "Weight gain", "Nausea", "Rash", "Dizziness", "Visual disturbances"],
+    "interactions": [
+      { "type": "warn", "drug": "Glimepiride + Fluconazole", "body": "Azole antifungals inhibit CYP2C9, significantly increasing glimepiride levels and hypoglycaemia risk. Dose reduction may be needed." },
+      { "type": "warn", "drug": "Glimepiride + NSAIDs (e.g., Ibuprofen)", "body": "NSAIDs can displace sulfonylureas from protein binding and impair renal clearance, potentiating hypoglycaemic effect." },
+      { "type": "ok", "drug": "Glimepiride + Metformin", "body": "Highly synergistic combination. Metformin does not increase hypoglycaemia risk. Standard of care in Indian T2DM management." }
+    ]
+  },
+  "salbutamol": {
+    "name": "Salbutamol (Albuterol)",
+    "class": "Short-acting beta-2 adrenoceptor agonist (SABA)",
+    "route": "Inhaler / Nebulised / Oral / IV",
+    "standard_dose": "100–200 mcg (1–2 puffs) inhaled as needed for breathlessness / 2.5–5 mg via nebuliser",
+    "indication": "Acute relief of bronchospasm in asthma or COPD, exercise-induced asthma.",
+    "contraindications": [
+      { "type": "absolute", "text": "Hypersensitivity to salbutamol" },
+      { "type": "caution", "text": "Hyperthyroidism — may potentiate tachyarrhythmias" },
+      { "type": "caution", "text": "Cardiovascular disease (ischaemic heart disease, arrhythmias)" },
+      { "type": "caution", "text": "Hypokalaemia — salbutamol shifts K+ into cells, worsening low potassium" }
+    ],
+    "side_effects": ["Fine tremor (very common)", "Palpitations", "Tachycardia", "Headache", "Muscle cramps", "Hypokalaemia"],
+    "interactions": [
+      { "type": "danger", "drug": "Salbutamol + Beta-blockers (e.g., Propranolol)", "body": "Beta-blockers antagonize the bronchodilatory effect of salbutamol and can induce severe bronchospasm. Avoid non-selective beta-blockers in asthmatics." },
+      { "type": "warn", "drug": "Salbutamol + Loop Diuretics (e.g., Furosemide)", "body": "Additive hypokalaemia. Both drugs lower serum potassium. Monitor U&Es closely, especially in acute severe asthma." },
+      { "type": "warn", "drug": "Salbutamol + Theophylline", "body": "Additive sympathetic stimulation. Increases risk of tachycardia, palpitations, and hypokalaemia." }
+    ]
+  },
+  
+  "losartan": {
+    "name": "Losartan",
+    "class": "Angiotensin II Receptor Blocker (ARB)",
+    "route": "Oral",
+    "standard_dose": "50–100 mg once daily",
+    "indication": "Hypertension, diabetic nephropathy, heart failure with reduced ejection fraction (HFrEF).",
+    "contraindications": [
+      { "type": "absolute", "text": "Pregnancy (teratogenic)" },
+      { "type": "absolute", "text": "Bilateral renal artery stenosis" },
+      { "type": "caution", "text": "Renal impairment — monitor serum potassium and creatinine" },
+      { "type": "caution", "text": "Hyperkalaemia" }
+    ],
+    "side_effects": ["Dizziness", "Hyperkalaemia", "Hypotension", "Fatigue", "Back pain", "Renal dysfunction"],
+    "interactions": [
+      { "type": "warn", "drug": "Losartan + Potassium supplements", "body": "High risk of severe hyperkalaemia. Avoid concurrent use unless strictly indicated with monitoring." },
+      { "type": "danger", "drug": "Losartan + Lithium", "body": "ARBs reduce lithium excretion, leading to toxic lithium levels. Avoid combination." },
+      { "type": "ok", "drug": "Losartan + Amlodipine", "body": "Synergistic blood pressure lowering. Safe and highly common combination." }
+    ]
+  },
+  "bisoprolol": {
+    "name": "Bisoprolol",
+    "class": "Beta-blocker (Cardioselective / Beta-1)",
+    "route": "Oral",
+    "standard_dose": "2.5–10 mg once daily",
+    "indication": "Hypertension, stable angina, rate control in atrial fibrillation, core HFrEF therapy.",
+    "contraindications": [
+      { "type": "absolute", "text": "Acute decompensated heart failure" },
+      { "type": "absolute", "text": "Second or third-degree heart block (without pacemaker)" },
+      { "type": "absolute", "text": "Severe asthma or severe COPD" },
+      { "type": "absolute", "text": "Cardiogenic shock" },
+      { "type": "caution", "text": "Diabetes — may mask symptoms of hypoglycaemia (tremor, tachycardia)" },
+      { "type": "caution", "text": "Peripheral vascular disease — may worsen symptoms" }
+    ],
+    "side_effects": ["Bradycardia", "Fatigue", "Cold extremities", "Dizziness", "Bronchospasm (rare)", "Sleep disturbances", "Erectile dysfunction"],
+    "interactions": [
+      { "type": "warn", "drug": "Bisoprolol + Verapamil/Diltiazem", "body": "High risk of severe bradycardia and heart block. Avoid IV verapamil in patients on beta-blockers." },
+      { "type": "warn", "drug": "Bisoprolol + Insulin", "body": "May mask warning signs of hypoglycaemia. Advise diabetic patients to monitor blood sugars closely." },
+      { "type": "ok", "drug": "Bisoprolol + Aspirin", "body": "Standard post-MI combination. No significant pharmacokinetic interaction." }
+    ]
+  },
+  "furosemide": {
+    "name": "Furosemide",
+    "class": "Loop Diuretic",
+    "route": "Oral / IV / IM",
+    "standard_dose": "20–80 mg daily (oral) / 20–40 mg IV (acute pulmonary oedema)",
+    "indication": "Acute and chronic fluid overload (heart failure, renal failure, cirrhosis), severe hypertension.",
+    "contraindications": [
+      { "type": "absolute", "text": "Anuria (severe renal failure unresponsive to drug)" },
+      { "type": "absolute", "text": "Severe hypovolaemia or dehydration" },
+      { "type": "absolute", "text": "Hepatic coma" },
+      { "type": "caution", "text": "Hypokalaemia — correct before or during use" },
+      { "type": "caution", "text": "Ototoxicity risk — use lowest effective dose, especially IV" }
+    ],
+    "side_effects": ["Hypokalaemia", "Hyponatraemia", "Dehydration", "Hypotension", "Ototoxicity (high IV doses)", "Gout (hyperuricaemia)", "Muscle cramps"],
+    "interactions": [
+      { "type": "danger", "drug": "Furosemide + Aminoglycosides (e.g., Gentamicin)", "body": "Additive ototoxicity and nephrotoxicity. Avoid concurrent use if possible." },
+      { "type": "warn", "drug": "Furosemide + Digoxin", "body": "Furosemide-induced hypokalaemia significantly increases the risk of fatal digoxin toxicity. Monitor potassium closely." },
+      { "type": "warn", "drug": "Furosemide + NSAIDs (e.g., Ibuprofen)", "body": "NSAIDs reduce the diuretic and antihypertensive effect of furosemide and increase nephrotoxicity risk." }
+    ]
+  },
+  "rosuvastatin": {
+    "name": "Rosuvastatin",
+    "class": "Statin (HMG-CoA reductase inhibitor)",
+    "route": "Oral",
+    "standard_dose": "10–40 mg once daily",
+    "indication": "Hyperlipidaemia, primary and secondary cardiovascular prevention. Considered highly potent, preferred in Indian patients with metabolic syndrome.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active liver disease" },
+      { "type": "absolute", "text": "Pregnancy and breastfeeding" },
+      { "type": "caution", "text": "Hypothyroidism" },
+      { "type": "caution", "text": "Asian population — may have higher plasma levels; start at 5-10mg" },
+      { "type": "caution", "text": "Renal impairment" }
+    ],
+    "side_effects": ["Myalgia", "Headache", "Nausea", "Abdominal pain", "Elevated transaminases", "Proteinuria (usually transient)", "Rhabdomyolysis (rare)"],
+    "interactions": [
+      { "type": "warn", "drug": "Rosuvastatin + Fenofibrate", "body": "Increased risk of myopathy and rhabdomyolysis. Use with caution and monitor CK levels." },
+      { "type": "danger", "drug": "Rosuvastatin + Cyclosporine", "body": "Massively increases rosuvastatin blood levels. Limit rosuvastatin to 5mg/day if combination is unavoidable." },
+      { "type": "ok", "drug": "Rosuvastatin + Ezetimibe", "body": "Synergistic lipid-lowering effect. Safe and highly recommended combination." }
+    ]
+  },
+  "pantoprazole": {
+    "name": "Pantoprazole",
+    "class": "Proton Pump Inhibitor (PPI)",
+    "route": "Oral / IV",
+    "standard_dose": "40 mg once daily before breakfast",
+    "indication": "GORD, peptic ulcer disease, H. pylori eradication, stress ulcer prophylaxis. Preferred over omeprazole in patients on clopidogrel.",
+    "contraindications": [
+      { "type": "absolute", "text": "Co-administration with rilpivirine" },
+      { "type": "caution", "text": "Prolonged use (>1 year) — risk of osteoporosis, B12/Mg deficiency" },
+      { "type": "caution", "text": "Liver disease" }
+    ],
+    "side_effects": ["Headache", "Diarrhoea", "Nausea", "Flatulence", "Abdominal pain", "Dizziness"],
+    "interactions": [
+      { "type": "ok", "drug": "Pantoprazole + Clopidogrel", "body": "Unlike omeprazole, pantoprazole has minimal CYP2C19 inhibition. Safe to use together." },
+      { "type": "warn", "drug": "Pantoprazole + Methotrexate", "body": "PPIs can elevate methotrexate levels. Avoid during high-dose methotrexate therapy." },
+      { "type": "warn", "drug": "Pantoprazole + Iron supplements", "body": "PPIs reduce stomach acid needed for iron absorption. May lead to iron deficiency over time." }
+    ]
+  },
+  "domperidone": {
+    "name": "Domperidone",
+    "class": "Prokinetic / Dopamine D2 receptor antagonist",
+    "route": "Oral",
+    "standard_dose": "10–20 mg three times daily before meals",
+    "indication": "Nausea and vomiting, dyspepsia, gastroparesis.",
+    "contraindications": [
+      { "type": "absolute", "text": "GI haemorrhage, mechanical obstruction, or perforation" },
+      { "type": "absolute", "text": "Prolactin-secreting pituitary tumour (prolactinoma)" },
+      { "type": "caution", "text": "QT prolongation — risk of ventricular arrhythmias (cardiac warning)" },
+      { "type": "caution", "text": "Hepatic impairment" }
+    ],
+    "side_effects": ["Dry mouth", "Headache", "Galactorrhoea", "Gynaecomastia", "Breast tenderness", "QT prolongation"],
+    "interactions": [
+      { "type": "danger", "drug": "Domperidone + Ketoconazole/Erythromycin", "body": "Strong CYP3A4 inhibitors increase domperidone levels, significantly raising the risk of fatal cardiac arrhythmias. Contraindicated." },
+      { "type": "warn", "drug": "Domperidone + Antipsychotics (e.g., Olanzapine)", "body": "Additive QT prolongation risk. Avoid combination or perform ECG monitoring." },
+      { "type": "ok", "drug": "Domperidone + Pantoprazole", "body": "Common combination for GORD and dyspepsia. No significant pharmacokinetic interaction." }
+    ]
+  },
+  "ondansetron": {
+    "name": "Ondansetron",
+    "class": "Serotonin (5-HT3) receptor antagonist (Antiemetic)",
+    "route": "Oral / IV / IM",
+    "standard_dose": "4–8 mg every 8 hours",
+    "indication": "Chemotherapy-induced nausea and vomiting (CINV), post-operative nausea and vomiting (PONV).",
+    "contraindications": [
+      { "type": "absolute", "text": "Congenital Long QT syndrome" },
+      { "type": "caution", "text": "Electrolyte imbalances (hypokalaemia, hypomagnesaemia)" },
+      { "type": "caution", "text": "Other QT-prolonging drugs" }
+    ],
+    "side_effects": ["Headache", "Constipation", "Dizziness", "Flushing", "QT prolongation", "Chest pain (rare)"],
+    "interactions": [
+      { "type": "warn", "drug": "Ondansetron + Sertraline/SSRIs", "body": "Additive risk of Serotonin Syndrome (rare) and QT prolongation. Monitor ECG." },
+      { "type": "warn", "drug": "Ondansetron + Tramadol", "body": "Ondansetron may reduce the analgesic effect of tramadol by interfering with its active metabolite via CYP2D6." },
+      { "type": "ok", "drug": "Ondansetron + Dexamethasone", "body": "Synergistic antiemetic effect. Standard of care for highly emetogenic chemotherapy." }
+    ]
+  },
+  "ciprofloxacin": {
+    "name": "Ciprofloxacin",
+    "class": "Fluoroquinolone antibiotic",
+    "route": "Oral / IV",
+    "standard_dose": "250–750 mg twice daily",
+    "indication": "UTIs, pyelonephritis, traveller's diarrhoea, severe GI infections, bone/joint infections.",
+    "contraindications": [
+      { "type": "absolute", "text": "Children under 18 (cartilage damage risk)" },
+      { "type": "absolute", "text": "Co-administration with tizanidine" },
+      { "type": "caution", "text": "Tendon disorders (e.g., Achilles tendinitis) — higher risk in elderly or on steroids" },
+      { "type": "caution", "text": "Epilepsy — lowers seizure threshold" },
+      { "type": "caution", "text": "QT prolongation" }
+    ],
+    "side_effects": ["Nausea", "Diarrhoea", "Tendon rupture/pain", "Dizziness", "Headache", "Photosensitivity", "Peripheral neuropathy"],
+    "interactions": [
+      { "type": "danger", "drug": "Ciprofloxacin + Theophylline", "body": "Ciprofloxacin significantly inhibits theophylline metabolism, risking fatal theophylline toxicity. Monitor levels." },
+      { "type": "warn", "drug": "Ciprofloxacin + Antacids/Iron", "body": "Cations chelate ciprofloxacin in the gut, preventing absorption. Separate by at least 2 hours." },
+      { "type": "warn", "drug": "Ciprofloxacin + Warfarin", "body": "May increase INR and bleeding risk. Monitor INR closely." }
+    ]
+  },
+  "doxycycline": {
+    "name": "Doxycycline",
+    "class": "Tetracycline antibiotic",
+    "route": "Oral / IV",
+    "standard_dose": "100 mg once or twice daily",
+    "indication": "Atypical pneumonias, acne vulgaris, tick-borne diseases, scrub typhus (common in India), chlamydia.",
+    "contraindications": [
+      { "type": "absolute", "text": "Children under 12 and pregnant women (discolours teeth and affects bone growth)" },
+      { "type": "caution", "text": "Severe hepatic impairment" },
+      { "type": "caution", "text": "Photosensitivity — advise sun protection" },
+      { "type": "caution", "text": "Myasthenia gravis — may exacerbate" }
+    ],
+    "side_effects": ["Nausea", "Oesophagitis (take with water, sit upright)", "Photosensitivity rash", "Diarrhoea", "Teeth discolouration"],
+    "interactions": [
+      { "type": "warn", "drug": "Doxycycline + Antacids/Milk", "body": "Calcium and magnesium chelate doxycycline, severely reducing absorption. Separate by 2-3 hours." },
+      { "type": "warn", "drug": "Doxycycline + Warfarin", "body": "May increase anticoagulant effect. Monitor INR." },
+      { "type": "ok", "drug": "Doxycycline + Paracetamol", "body": "No significant interaction. Safe to use for fever/pain relief alongside antibiotic." }
+    ]
+  },
+  "metronidazole": {
+    "name": "Metronidazole",
+    "class": "Nitroimidazole antibiotic / Antiprotozoal",
+    "route": "Oral / IV / Topical",
+    "standard_dose": "400–500 mg three times daily",
+    "indication": "Anaerobic infections, amoebiasis, giardiasis, bacterial vaginosis, pelvic inflammatory disease, H. pylori eradication.",
+    "contraindications": [
+      { "type": "absolute", "text": "First trimester of pregnancy (topical/intravaginal is ok)" },
+      { "type": "caution", "text": "Severe hepatic impairment — reduce dose" },
+      { "type": "caution", "text": "Blood dyscrasias" }
+    ],
+    "side_effects": ["Metallic taste", "Nausea", "Dark urine (harmless)", "Disulfiram-like reaction with alcohol", "Headache", "Ataxia (high doses)"],
+    "interactions": [
+      { "type": "danger", "drug": "Metronidazole + Alcohol", "body": "Causes a severe disulfiram-like reaction (flushing, vomiting, tachycardia, palpitations). Strictly avoid alcohol during and 48hrs after treatment." },
+      { "type": "warn", "drug": "Metronidazole + Warfarin", "body": "Potentiates warfarin effect, significantly increasing bleeding risk. Monitor INR and reduce warfarin dose." },
+      { "type": "ok", "drug": "Metronidazole + Omeprazole", "body": "Essential combination for H. pylori eradication triple therapy." }
+    ]
+  },
+  "albendazole": {
+    "name": "Albendazole",
+    "class": "Anthelmintic (Benzimidazole)",
+    "route": "Oral",
+    "standard_dose": "400 mg as a single dose (pinworm/roundworm) / 400mg BD for 1-3 months (hydatid/cysticercosis)",
+    "indication": "Hookworm, roundworm, pinworm, whipworm, neurocysticercosis (common in India), hydatid disease.",
+    "contraindications": [
+      { "type": "absolute", "text": "Pregnancy (teratogenic in animals)" },
+      { "type": "caution", "text": "Bone marrow suppression" },
+      { "type": "caution", "text": "Liver disease" }
+    ],
+    "side_effects": ["Abdominal pain", "Nausea", "Vomiting", "Headache", "Dizziness", "Reversible alopecia (prolonged use)", "Elevated LFTs"],
+    "interactions": [
+      { "type": "warn", "drug": "Albendazole + Dexamethasone/Corticosteroids", "body": "Increases plasma levels of albendazole active metabolite. Useful in neurocysticercosis but requires dose monitoring." },
+      { "type": "warn", "drug": "Albendazole + Theophylline", "body": "Albendazole may increase theophylline levels. Monitor theophylline toxicity." },
+      { "type": "ok", "drug": "Albendazole + Ibuprofen", "body": "No significant interaction. Ibuprofen may be used for pain during cysticercosis inflammation." }
+    ]
+  },
+  "fluconazole": {
+    "name": "Fluconazole",
+    "class": "Triazole antifungal",
+    "route": "Oral / IV",
+    "standard_dose": "150 mg single dose (vaginal candidiasis) / 50–400 mg daily (systemic)",
+    "indication": "Vaginal thrush, oral candidiasis, oesophageal candidiasis, cryptococcal meningitis, fungal UTI.",
+    "contraindications": [
+      { "type": "absolute", "text": "Co-administration with terfenadine or astemizole (QT risk)" },
+      { "type": "caution", "text": "Severe renal impairment — dose adjustment required" },
+      { "type": "caution", "text": "Hepatic disease — monitor LFTs" }
+    ],
+    "side_effects": ["Nausea", "Headache", "Abdominal pain", "Diarrhoea", "Elevated liver enzymes", "Rash", "QT prolongation"],
+    "interactions": [
+      { "type": "danger", "drug": "Fluconazole + Warfarin", "body": "Strong CYP2C9 inhibitor. Increases INR significantly, leading to severe bleeding. Monitor INR closely." },
+      { "type": "danger", "drug": "Fluconazole + Statins (e.g., Simvastatin)", "body": "Inhibits statin metabolism, high risk of myopathy/rhabdomyolysis. Pause statin." },
+      { "type": "warn", "drug": "Fluconazole + Sulfonylureas (e.g., Glimepiride)", "body": "Fluconazole prolongs half-life of sulfonylureas, causing severe hypoglycaemia. Monitor blood sugars." }
+    ]
+  },
+  "acyclovir": {
+    "name": "Aciclovir",
+    "class": "Antiviral (Nucleoside analogue)",
+    "route": "Oral / IV / Topical",
+    "standard_dose": "200–400 mg five times daily (oral) / 5–10 mg/kg IV TDS",
+    "indication": "Herpes simplex virus (HSV) infections, varicella zoster (chickenpox/shingles), herpes encephalitis.",
+    "contraindications": [
+      { "type": "absolute", "text": "Known hypersensitivity to aciclovir" },
+      { "type": "caution", "text": "Dehydration — high risk of aciclovir crystal nephropathy" },
+      { "type": "caution", "text": "Renal impairment — strict dose reduction required" }
+    ],
+    "side_effects": ["Nausea", "Vomiting", "Headache", "Renal impairment (crystal nephropathy if dehydrated)", "Neurotoxicity (confusion, hallucinations with IV)"],
+    "interactions": [
+      { "type": "warn", "drug": "Aciclovir + Tenofovir", "body": "Both drugs are nephrotoxic. Co-administration increases risk of acute kidney injury. Ensure adequate hydration." },
+      { "type": "warn", "drug": "Aciclovir + Mycophenolate", "body": "Aciclovir and mycophenolate compete for tubular secretion, increasing levels of both drugs. Monitor renal function." },
+      { "type": "ok", "drug": "Aciclovir + Paracetamol", "body": "No interaction. Safe to use for fever and pain associated with shingles." }
+    ]
+  },
+  "diclofenac": {
+    "name": "Diclofenac",
+    "class": "Non-Steroidal Anti-Inflammatory Drug (NSAID)",
+    "route": "Oral / Topical / IV / IM / PR",
+    "standard_dose": "50–75 mg two to three times daily (oral max 150mg/day)",
+    "indication": "Pain and inflammation in rheumatoid arthritis, osteoarthritis, ankylosing spondylitis, acute gout, post-op pain.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active peptic ulcer disease or GI bleeding" },
+      { "type": "absolute", "text": "Severe heart failure" },
+      { "type": "absolute", "text": "Third trimester of pregnancy" },
+      { "type": "caution", "text": "Ischaemic heart disease — diclofenac has higher cardiovascular risk than other NSAIDs" },
+      { "type": "caution", "text": "Asthma" }
+    ],
+    "side_effects": ["GI bleeding/ulcers", "Dyspepsia", "Nausea", "Hypertension", "Oedema", "Dizziness", "Hepatotoxicity (rare)"],
+    "interactions": [
+      { "type": "danger", "drug": "Diclofenac + Anticoagulants (Warfarin)", "body": "Severe GI bleeding risk. NSAIDs damage gastric mucosa and inhibit platelets. Avoid combination." },
+      { "type": "warn", "drug": "Diclofenac + Lisinopril/ACEi", "body": "Reduces antihypertensive effect and precipitates acute renal failure, especially in elderly." },
+      { "type": "warn", "drug": "Diclofenac + Lithium", "body": "NSAIDs decrease lithium clearance, leading to toxic lithium levels." }
+    ]
+  },
+  "aceclofenac": {
+    "name": "Aceclofenac",
+    "class": "Non-Steroidal Anti-Inflammatory Drug (NSAID)",
+    "route": "Oral / Topical",
+    "standard_dose": "100 mg twice daily",
+    "indication": "Osteoarthritis, rheumatoid arthritis, ankylosing spondylitis, toothache. Extremely popular oral NSAID in India.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active peptic ulcer" },
+      { "type": "absolute", "text": "Severe heart failure" },
+      { "type": "absolute", "text": "Third trimester pregnancy" },
+      { "type": "caution", "text": "Asthma" },
+      { "type": "caution", "text": "Renal or hepatic impairment" }
+    ],
+    "side_effects": ["Dyspepsia", "Abdominal pain", "Nausea", "Diarrhoea", "Dizziness", "Rash", "Elevated LFTs"],
+    "interactions": [
+      { "type": "danger", "drug": "Aceclofenac + Methotrexate", "body": "NSAIDs reduce methotrexate clearance, leading to severe, potentially fatal toxicity. Avoid." },
+      { "type": "warn", "drug": "Aceclofenac + Tacrolimus", "body": "Increased risk of NSAID-induced nephrotoxicity. Monitor renal function." },
+      { "type": "ok", "drug": "Aceclofenac + Pantoprazole", "body": "Standard practice in India. Pantoprazole protects against NSAID-induced gastric ulcers." }
+    ]
+  },
+  "etoricoxib": {
+    "name": "Etoricoxib",
+    "class": "COX-2 Selective NSAID",
+    "route": "Oral",
+    "standard_dose": "30–120 mg once daily",
+    "indication": "Osteoarthritis, rheumatoid arthritis, ankylosing spondylitis, acute gout. Preferred for patients at high GI bleed risk.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active peptic ulcer disease" },
+      { "type": "absolute", "text": "Severe hepatic impairment (Child-Pugh >9)" },
+      { "type": "absolute", "text": "Ischaemic heart disease, stroke, or peripheral arterial disease" },
+      { "type": "caution", "text": "Uncontrolled hypertension — etoricoxib raises BP" },
+      { "type": "caution", "text": "Renal impairment" }
+    ],
+    "side_effects": ["Hypertension", "Oedema", "Abdominal pain", "Dyspepsia", "Headache", "Fatigue"],
+    "interactions": [
+      { "type": "warn", "drug": "Etoricoxib + Warfarin", "body": "COX-2 inhibitors can increase INR and bleeding risk. Monitor INR closely." },
+      { "type": "warn", "drug": "Etoricoxib + ACEi/ARBs", "body": "Diminishes antihypertensive effect and increases risk of acute renal failure." },
+      { "type": "ok", "drug": "Etoricoxib + Paracetamol", "body": "No significant pharmacokinetic interaction. Safe for multimodal analgesia." }
+    ]
+  },
+  "tramadol": {
+    "name": "Tramadol",
+    "class": "Opioid analgesic (weak) + SNRI action",
+    "route": "Oral / IV / IM / PR",
+    "standard_dose": "50–100 mg every 4–6 hours (max 400mg/day)",
+    "indication": "Moderate to severe pain (post-operative, musculoskeletal, neuropathic).",
+    "contraindications": [
+      { "type": "absolute", "text": "Uncontrolled epilepsy" },
+      { "type": "absolute", "text": "Acute intoxication with alcohol, hypnotics, or other CNS depressants" },
+      { "type": "caution", "text": "Risk of dependence and addiction (Schedule IV drug in India)" },
+      { "type": "caution", "text": "Renal or hepatic impairment — reduce dose" }
+    ],
+    "side_effects": ["Nausea", "Constipation", "Dizziness", "Drowsiness", "Headache", "Seizures (at high doses)", "Serotonin syndrome"],
+    "interactions": [
+      { "type": "danger", "drug": "Tramadol + SSRIs (e.g., Sertraline)", "body": "High risk of Serotonin Syndrome (agitation, tremor, hyperthermia). Avoid combination." },
+      { "type": "danger", "drug": "Tramadol + MAOIs", "body": "Risk of serotonin syndrome and CNS toxicity. Do not use within 14 days of MAOI discontinuation." },
+      { "type": "warn", "drug": "Tramadol + Carbamazepine", "body": "Carbamazepine induces CYP enzymes, significantly reducing tramadol's analgesic effect." }
+    ]
+  },
+  "pregabalin": {
+    "name": "Pregabalin",
+    "class": "Antiepileptic / Neuropathic pain agent (Calcium channel alpha-2-delta ligand)",
+    "route": "Oral",
+    "standard_dose": "75–150 mg twice daily",
+    "indication": "Neuropathic pain (diabetic neuropathy, post-herpetic neuralgia), fibromyalgia, epilepsy adjunct.",
+    "contraindications": [
+      { "type": "absolute", "text": "Known hypersensitivity" },
+      { "type": "caution", "text": "History of substance abuse — potential for dependence/euphoria" },
+      { "type": "caution", "text": "Renal impairment — dose must be strictly adjusted based on CrCl" },
+      { "type": "caution", "text": "Heart failure — may cause peripheral oedema" }
+    ],
+    "side_effects": ["Dizziness", "Drowsiness", "Peripheral oedema", "Weight gain", "Blurred vision", "Ataxia", "Cognitive impairment"],
+    "interactions": [
+      { "type": "warn", "drug": "Pregabalin + Opioids (e.g., Tramadol)", "body": "Additive CNS depression and respiratory depression. Use lowest effective doses." },
+      { "type": "warn", "drug": "Pregabalin + Alcohol", "body": "Increases sedation and dizziness. Advise patient to avoid alcohol." },
+      { "type": "ok", "drug": "Pregabalin + Paracetamol", "body": "No interaction. Safe to combine for mixed pain types." }
+    ]
+  },
+  "gabapentin": {
+    "name": "Gabapentin",
+    "class": "Antiepileptic / Neuropathic pain agent",
+    "route": "Oral",
+    "standard_dose": "300 mg on day 1, titrate up to 300–600 mg TDS",
+    "indication": "Neuropathic pain, post-herpetic neuralgia, epilepsy.",
+    "contraindications": [
+      { "type": "absolute", "text": "Hypersensitivity" },
+      { "type": "caution", "text": "Renal impairment — strict dose adjustment required" },
+      { "type": "caution", "text": "Respiratory disease — reports of respiratory depression, especially with opioids" }
+    ],
+    "side_effects": ["Drowsiness", "Dizziness", "Ataxia", "Fatigue", "Nystagmus", "Tremor", "Weight gain"],
+    "interactions": [
+      { "type": "warn", "drug": "Gabapentin + Morphine", "body": "Morphine increases gabapentin AUC. Increased risk of CNS depression (lethal respiratory depression reported)." },
+      { "type": "warn", "drug": "Gabapentin + Antacids", "body": "Antacids reduce gabapentin bioavailability. Take gabapentin at least 2 hours after antacids." },
+      { "type": "ok", "drug": "Gabapentin + Amitriptyline", "body": "Commonly combined for severe neuropathic pain. Monitor for additive drowsiness." }
+    ]
+  },
+  "amitriptyline": {
+    "name": "Amitriptyline",
+    "class": "Tricyclic Antidepressant (TCA)",
+    "route": "Oral",
+    "standard_dose": "10–25 mg at night (pain) / 50–150 mg at night (depression)",
+    "indication": "Neuropathic pain, fibromyalgia, migraine prophylaxis, major depressive disorder.",
+    "contraindications": [
+      { "type": "absolute", "text": "Recent myocardial infarction" },
+      { "type": "absolute", "text": "Arrhythmias (especially heart block)" },
+      { "type": "absolute", "text": "Acute porphyria" },
+      { "type": "caution", "text": "Epilepsy — lowers seizure threshold" },
+      { "type": "caution", "text": "Closed-angle glaucoma — anticholinergic effect" },
+      { "type": "caution", "text": "Urinary retention / BPH" }
+    ],
+    "side_effects": ["Sedation", "Dry mouth", "Constipation", "Blurred vision", "Urinary retention", "Orthostatic hypotension", "Weight gain", "QT prolongation"],
+    "interactions": [
+      { "type": "danger", "drug": "Amitriptyline + MAOIs", "body": "Risk of fatal serotonin syndrome. Minimum 14-day washout required between drugs." },
+      { "type": "warn", "drug": "Amitriptyline + Warfarin", "body": "TCAs can alter anticoagulant response. Monitor INR." },
+      { "type": "warn", "drug": "Amitriptyline + Alcohol", "body": "Severe additive CNS depression. Strictly advise against alcohol." }
+    ]
+  },
+  "escitalopram": {
+    "name": "Escitalopram",
+    "class": "Selective Serotonin Reuptake Inhibitor (SSRI)",
+    "route": "Oral",
+    "standard_dose": "10–20 mg once daily",
+    "indication": "Major depressive disorder, generalised anxiety disorder (GAD), panic disorder, social anxiety.",
+    "contraindications": [
+      { "type": "absolute", "text": "Co-administration with MAOIs or pimozide" },
+      { "type": "absolute", "text": "QT prolongation history" },
+      { "type": "caution", "text": "Epilepsy" },
+      { "type": "caution", "text": "Bipolar disorder — may trigger manic switch" },
+      { "type": "caution", "text": "Bleeding disorders — SSRIs impair platelet aggregation" }
+    ],
+    "side_effects": ["Nausea", "Headache", "Insomnia or somnolence", "Sexual dysfunction", "Weight changes", "Serotonin syndrome (rare)", "Hyponatraemia (elderly)"],
+    "interactions": [
+      { "type": "danger", "drug": "Escitalopram + Tramadol", "body": "High risk of Serotonin Syndrome. Avoid concurrent use." },
+      { "type": "warn", "drug": "Escitalopram + Aspirin/Warfarin", "body": "Additive impairment of haemostasis. Increased risk of upper GI bleeding. Consider gastroprotection." },
+      { "type": "ok", "drug": "Escitalopram + Propranolol", "body": "Often used together for performance anxiety (physical symptoms). No pharmacokinetic interaction." }
+    ]
+  },
+  "sertraline": {
+    "name": "Sertraline",
+    "class": "Selective Serotonin Reuptake Inhibitor (SSRI)",
+    "route": "Oral",
+    "standard_dose": "50–200 mg once daily",
+    "indication": "Depression, OCD, PTSD, panic disorder, social anxiety. First-line SSRI post-MI.",
+    "contraindications": [
+      { "type": "absolute", "text": "MAOI use within 14 days" },
+      { "type": "caution", "text": "Epilepsy" },
+      { "type": "caution", "text": "Liver disease — lower starting dose" },
+      { "type": "caution", "text": "Bipolar disorder" }
+    ],
+    "side_effects": ["Nausea", "Diarrhoea", "Tremor", "Dysfunction", "Dizziness", "Insomnia", "Sweating"],
+    "interactions": [
+      { "type": "danger", "drug": "Sertraline + Sumatriptan", "body": "Risk of serotonin syndrome. Avoid combination." },
+      { "type": "warn", "drug": "Sertraline + Phenytoin", "body": "Sertraline may increase phenytoin levels. Monitor phenytoin levels." },
+      { "type": "ok", "drug": "Sertraline + Metformin", "body": "No interaction. Safe to co-prescribe in patients with diabetes and depression." }
+    ]
+  },
+  "clonazepam": {
+    "name": "Clonazepam",
+    "class": "Benzodiazepine (high potency)",
+    "route": "Oral / Sublingual",
+    "standard_dose": "0.25–0.5 mg twice daily (max 4mg/day)",
+    "indication": "Epilepsy (myoclonic, absence seizures), panic disorder, acute anxiety.",
+    "contraindications": [
+      { "type": "absolute", "text": "Severe respiratory insufficiency" },
+      { "type": "absolute", "text": "Sleep apnoea" },
+      { "type": "absolute", "text": "Myasthenia gravis" },
+      { "type": "absolute", "text": "Acute narrow-angle glaucoma" },
+      { "type": "caution", "text": "Risk of dependence, tolerance, and withdrawal — prescribe short-term only" }
+    ],
+    "side_effects": ["Drowsiness", "Dizziness", "Ataxia", "Cognitive impairment", "Amnesia", "Depression", "Paradoxical aggression"],
+    "interactions": [
+      { "type": "danger", "drug": "Clonazepam + Opioids", "body": "Profound CNS and respiratory depression, potentially fatal. Strictly limit doses and duration if co-prescribed." },
+      { "type": "warn", "drug": "Clonazepam + Alcohol", "body": "Enhanced sedation and respiratory depression. Fatal overdose risk." },
+      { "type": "warn", "drug": "Clonazepam + Valproate", "body": "Valproate can inhibit clonazepam metabolism, increasing sedation. May also precipitate absence status." }
+    ]
+  },
+  "olanzapine": {
+    "name": "Olanzapine",
+    "class": "Atypical antipsychotic (Thienobenzodiazepine)",
+    "route": "Oral / IM",
+    "standard_dose": "5–20 mg once daily",
+    "indication": "Schizophrenia, bipolar disorder (mania and maintenance), antiemetic (off-label for CINV).",
+    "contraindications": [
+      { "type": "absolute", "text": "Known hypersensitivity" },
+      { "type": "caution", "text": "Diabetes mellitus — high risk of causing/worsening hyperglycaemia" },
+      { "type": "caution", "text": "Dyslipidaemia" },
+      { "type": "caution", "text": "Dementia in elderly — increased mortality risk" }
+    ],
+    "side_effects": ["Significant weight gain", "Metabolic syndrome", "Sedation", "Extrapyramidal symptoms (EPS)", "Hyperprolactinaemia", "Orthostatic hypotension", "QT prolongation"],
+    "interactions": [
+      { "type": "warn", "drug": "Olanzapine + Carbamazepine", "body": "Carbamazepine induces CYP1A2, significantly lowering olanzapine levels. May lose efficacy." },
+      { "type": "danger", "drug": "Olanzapine + Domperidone", "body": "Both prolong QT interval. High risk of fatal ventricular arrhythmias (Torsades de Pointes). Avoid." },
+      { "type": "warn", "drug": "Olanzapine + Fluvoxamine", "body": "Fluvoxamine inhibits CYP1A2, massively increasing olanzapine levels. Halve olanzapine dose." }
+    ]
+  },
+  "quetiapine": {
+    "name": "Quetiapine",
+    "class": "Atypical antipsychotic",
+    "route": "Oral",
+    "standard_dose": "25–300 mg daily (varies vastly by indication)",
+    "indication": "Schizophrenia, bipolar disorder, adjunct in major depression. Low-dose (25-50mg) heavily used off-label for insomnia in India.",
+    "contraindications": [
+      { "type": "absolute", "text": "Hypersensitivity" },
+      { "type": "caution", "text": "Elderly with dementia — increased mortality" },
+      { "type": "caution", "text": "Cardiovascular/cerebrovascular disease" },
+      { "type": "caution", "text": "Risk of metabolic syndrome" }
+    ],
+    "side_effects": ["Sedation (very common at low dose)", "Dizziness", "Weight gain", "Metabolic changes", "Dry mouth", "Hypotension"],
+    "interactions": [
+      { "type": "warn", "drug": "Quetiapine + Phenytoin/Carbamazepine", "body": "Strong CYP3A4 inducers drastically reduce quetiapine levels. Dose increase may be needed." },
+      { "type": "warn", "drug": "Quetiapine + Ketoconazole", "body": "CYP3A4 inhibitor increases quetiapine levels. Reduce quetiapine dose." },
+      { "type": "ok", "drug": "Quetiapine + Escitalopram", "body": "Common combination for bipolar depression or depression with insomnia. Monitor for QTc if high doses used." }
+    ]
+  },
+  "levocetirizine": {
+    "name": "Levocetirizine",
+    "class": "Second-generation antihistamine (H1 antagonist)",
+    "route": "Oral",
+    "standard_dose": "5 mg once daily",
+    "indication": "Allergic rhinitis, chronic urticaria. Preferred over cetirizine as it is the active enantiomer (less sedation).",
+    "contraindications": [
+      { "type": "absolute", "text": "Severe renal impairment (CrCl <10) without dose adjustment" },
+      { "type": "caution", "text": "Epilepsy" },
+      { "type": "caution", "text": "Renal impairment (CrCl 10-50) — dose to 5mg on alternate days" }
+    ],
+    "side_effects": ["Somnolence", "Fatigue", "Dry mouth", "Headache"],
+    "interactions": [
+      { "type": "warn", "drug": "Levocetirizine + Alcohol", "body": "Additive CNS depression. Avoid alcohol." },
+      { "type": "warn", "drug": "Levocetirizine + CNS depressants", "body": "May enhance sedative effects." },
+      { "type": "ok", "drug": "Levocetirizine + Montelukast", "body": "Highly synergistic for allergic rhinitis. Very common, safe, fixed-dose combo in India." }
+    ]
+  },
+  "montelukast": {
+    "name": "Montelukast",
+    "class": "Leukotriene receptor antagonist",
+    "route": "Oral",
+    "standard_dose": "10 mg once daily at bedtime (adults)",
+    "indication": "Prophylaxis and chronic treatment of asthma, allergic rhinitis, exercise-induced bronchoconstriction.",
+    "contraindications": [
+      { "type": "absolute", "text": "Phenylketonuria (chewable tablets contain aspartame)" },
+      { "type": "caution", "text": "Neuropsychiatric events — FDA warns of depression, agitation, suicidal ideation" },
+      { "type": "caution", "text": "Not for acute asthma attacks" }
+    ],
+    "side_effects": ["Headache", "Abdominal pain", "Behavioural changes/agitation", "Depression", "Sleep disturbances", "Upper respiratory infection"],
+    "interactions": [
+      { "type": "warn", "drug": "Montelukast + Gemfibrozil", "body": "Increases systemic exposure of montelukast. Not usually clinically significant but be aware." },
+      { "type": "ok", "drug": "Montelukast + Budesonide", "body": "Excellent synergistic asthma control. Standard of care to reduce inhaled steroid dose." },
+      { "type": "ok", "drug": "Montelukast + Levocetirizine", "body": "No pharmacokinetic interaction. Excellent for combined asthma and allergic rhinitis." }
+    ]
+  },
+  "budesonide": {
+    "name": "Budesonide",
+    "class": "Inhaled Corticosteroid (ICS)",
+    "route": "Inhaler / Nebuliser / Nasal spray / Oral",
+    "standard_dose": "200–800 mcg twice daily via inhaler (asthma)",
+    "indication": "Maintenance therapy for asthma, COPD, allergic rhinitis.",
+    "contraindications": [
+      { "type": "absolute", "text": "Status asthmaticus (not for acute relief)" },
+      { "type": "caution", "text": "Active pulmonary tuberculosis" },
+      { "type": "caution", "text": "Oropharyngeal candidiasis (thrush) — advise rinsing mouth after use" }
+    ],
+    "side_effects": ["Oral thrush (very common)", "Dysphonia (hoarse voice)", "Cough", "Sore throat"],
+    "interactions": [
+      { "type": "warn", "drug": "Budesonide + Strong CYP3A4 inhibitors (e.g., Ketoconazole, Clarithromycin)", "body": "Can increase systemic steroid exposure, leading to Cushing's syndrome or adrenal suppression." },
+      { "type": "ok", "drug": "Budesonide + Salbutamol", "body": "Standard asthma regimen. Salbutamol is reliever, budesonide is preventer. No negative interaction." },
+      { "type": "ok", "drug": "Budesonide + Formoterol", "body": "Synergistic combination (Symbicort) for asthma/COPD maintenance and rescue." }
+    ]
+  },
+  "fluticasone": {
+    "name": "Fluticasone",
+    "class": "Inhaled/Nasal Corticosteroid",
+    "route": "Inhaler / Nasal spray / Topical",
+    "standard_dose": "100–500 mcg twice daily (inhaler) / 2 sprays per nostril daily (nasal)",
+    "indication": "Asthma, COPD, allergic rhinitis. Topical forms for eczema/dermatitis.",
+    "contraindications": [
+      { "type": "absolute", "text": "Acute severe asthma" },
+      { "type": "caution", "text": "Avoid stopping abruptly — taper if high dose/long-term" }
+    ],
+    "side_effects": ["Hoarseness", "Oral candidiasis", "Nasal dryness/epistaxis (nasal spray)", "Skin thinning (topical)"],
+    "interactions": [
+      { "type": "warn", "drug": "Fluticasone + Ritonavir", "body": "Strong CYP3A4 inhibitor. Can cause massive increase in fluticasone levels, leading to adrenal crisis. Contraindicated." },
+      { "type": "ok", "drug": "Fluticasone + Salbutamol", "body": "No pharmacokinetic interaction. Standard asthma therapy." }
+    ]
+  },
+  "ambroxol": {
+    "name": "Ambroxol",
+    "class": "Mucolytic / Expectorant",
+    "route": "Oral",
+    "standard_dose": "30 mg three times daily",
+    "indication": "Productive cough, acute/chronic bronchitis, bronchiectasis. Very common OTC cough syrup ingredient in India.",
+    "contraindications": [
+      { "type": "absolute", "text": "Known hypersensitivity" },
+      { "type": "caution", "text": "Gastric ulceration — may disrupt gastric mucosal barrier" },
+      { "type": "caution", "text": "Dry cough — not indicated (use antitussive)" }
+    ],
+    "side_effects": ["GI upset", "Nausea", "Vomiting", "Diarrhoea", "Rash"],
+    "interactions": [
+      { "type": "ok", "drug": "Ambroxol + Amoxicillin", "body": "Ambroxol increases antibiotic penetration into bronchial secretions. Beneficial interaction." },
+      { "type": "ok", "drug": "Ambroxol + Salbutamol", "body": "No interaction. Safe to combine for productive wheezy cough." }
+    ]
+  },
+  "teneligliptin": {
+    "name": "Teneligliptin",
+    "class": "Dipeptidyl peptidase-4 (DPP-4) inhibitor",
+    "route": "Oral",
+    "standard_dose": "20 mg once daily",
+    "indication": "Type 2 diabetes mellitus. Extremely popular in India due to low cost, once-daily dosing, and renal safety.",
+    "contraindications": [
+      { "type": "absolute", "text": "Type 1 diabetes" },
+      { "type": "absolute", "text": "Diabetic ketoacidosis" },
+      { "type": "caution", "text": "Renal impairment — no dose adjustment needed (unlike sitagliptin)" },
+      { "type": "caution", "text": "Pancreatitis history" }
+    ],
+    "side_effects": ["Nasopharyngitis", "Headache", "Constipation", "Abdominal pain", "Rare: acute pancreatitis", "Rare: bullous pemphigoid"],
+    "interactions": [
+      { "type": "ok", "drug": "Teneligliptin + Metformin", "body": "Highly recommended combination. Complementary mechanisms without increasing hypoglycaemia risk." },
+      { "type": "ok", "drug": "Teneligliptin + Glimepiride", "body": "Safe, but glimepiride increases hypoglycaemia risk. May need to reduce sulfonylurea dose." },
+      { "type": "ok", "drug": "Teneligliptin + Pioglitazone", "body": "Safe combination. Watch for fluid retention/weight gain from pioglitazone." }
+    ]
+  },
+  "empagliflozin": {
+    "name": "Empagliflozin",
+    "class": "Sodium-Glucose Co-Transporter 2 (SGLT2) inhibitor",
+    "route": "Oral",
+    "standard_dose": "10–25 mg once daily",
+    "indication": "Type 2 diabetes, HFrEF (regardless of diabetes status), CKD. Now a core guideline-directed therapy.",
+    "contraindications": [
+      { "type": "absolute", "text": "Type 1 diabetes" },
+      { "type": "absolute", "text": "Severe renal impairment (eGFR <20 for diabetes; <45 for HF)" },
+      { "type": "caution", "text": "Recurrent genital mycotic infections" },
+      { "type": "caution", "text": "Low fluid intake/dehydration — risk of hypotension" }
+    ],
+    "side_effects": ["Genital mycotic infections", "Urinary tract infections", "Polyuria", "Hypotension", "Euglycemic DKA (rare)", "Lower limb amputation risk (rare)"],
+    "interactions": [
+      { "type": "warn", "drug": "Empagliflozin + Loop Diuretics (Furosemide)", "body": "Additive volume depletion leading to severe hypotension. Monitor volume status." },
+      { "type": "ok", "drug": "Empagliflozin + Metformin", "body": "Excellent combination. Empagliflozin mitigates some metformin weight-gain neutrality (causes weight loss)." },
+      { "type": "ok", "drug": "Empagliflozin + Bisoprolol", "body": "Standard HFrEF combination. No negative pharmacokinetic interactions." }
+    ]
+  },
+  "voglibose": {
+    "name": "Voglibose",
+    "class": "Alpha-glucosidase inhibitor",
+    "route": "Oral",
+    "standard_dose": "0.2–0.3 mg three times daily immediately before meals",
+    "indication": "Type 2 diabetes mellitus, specifically for post-prandial hyperglycaemia (common in Indian diets high in refined carbs).",
+    "contraindications": [
+      { "type": "absolute", "text": "Inflammatory bowel disease" },
+      { "type": "absolute", "text": "GI obstruction or hernia" },
+      { "type": "absolute", "text": "Severe renal impairment" },
+      { "type": "caution", "text": "Must be taken exactly with the first bite of food to work" }
+    ],
+    "side_effects": ["Flatulence", "Abdominal distension", "Diarrhoea", "Borborygmi (stomach rumbling)"],
+    "interactions": [
+      { "type": "ok", "drug": "Voglibose + Metformin", "body": "Very common Indian combination targeting both fasting (metformin) and post-prandial (voglibose) sugars." },
+      { "type": "warn", "drug": "Voglibose + Sucrose/Refined Sugar", "body": "If patient consumes sucrose during hypoglycaemia, voglibose will prevent its breakdown, prolonging the hypoglycaemia. Treat hypos with pure glucose (dextrose) tablets, not sugar." }
+    ]
+  },
+  "pioglitazone": {
+    "name": "Pioglitazone",
+    "class": "Thiazolidinedione (PPAR-gamma agonist)",
+    "route": "Oral",
+    "standard_dose": "15–45 mg once daily",
+    "indication": "Type 2 diabetes mellitus (insulin sensitiser). Useful in patients with severe insulin resistance like PCOS.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active liver disease or transaminases >2.5x ULN" },
+      { "type": "absolute", "text": "New York Heart Association Class III/IV heart failure" },
+      { "type": "caution", "text": "Bladder cancer history — FDA warning, avoid if prior history" },
+      { "type": "caution", "text": "Risk of fractures (women)" },
+      { "type": "caution", "text": "Macular oedema" }
+    ],
+    "side_effects": ["Weight gain", "Fluid retention/oedema", "Heart failure exacerbation", "Bone fractures", "Macular oedema (rare)"],
+    "interactions": [
+      { "type": "warn", "drug": "Pioglitazone + Insulin", "body": "Increased risk of fluid retention and heart failure. Monitor closely if combination is essential." },
+      { "type": "ok", "drug": "Pioglitazone + Metformin", "body": "Excellent combination targeting insulin resistance peripherally and hepatically." },
+      { "type": "ok", "drug": "Pioglitazone + Glimepiride", "body": "Common triple therapy combination in India. Weight gain and oedema are additive." }
+    ]
+  },
+  "loperamide": {
+    "name": "Loperamide",
+    "class": "Antimotility agent / Opioid receptor agonist (peripheral)",
+    "route": "Oral",
+    "standard_dose": "4 mg initially, then 2 mg after each loose stool (max 16mg/day)",
+    "indication": "Acute diarrhoea, chronic diarrhoea (e.g., IBS-D).",
+    "contraindications": [
+      { "type": "absolute", "text": "Bloody diarrhoea or high fever (signs of invasive bacterial infection like Shigella)" },
+      { "type": "absolute", "text": "C. difficile colitis" },
+      { "type": "absolute", "text": "Ileus" },
+      { "type": "caution", "text": "Children under 2 years" }
+    ],
+    "side_effects": ["Constipation", "Abdominal cramps", "Dizziness", "Nausea", "Dry mouth"],
+    "interactions": [
+      { "type": "danger", "drug": "Loperamide + Desmopressin", "body": "Loperamide reduces GI motility, causing desmopressin to be highly absorbed, leading to severe water intoxication/hyponatraemia." },
+      { "type": "warn", "drug": "Loperamide + P-glycoprotein inhibitors (e.g., Quinidine, Ritonavir)", "body": "Increases systemic loperamide levels, risking fatal cardiac arrhythmias (QT prolongation)." },
+      { "type": "ok", "drug": "Loperamide + Oral Rehydration Salts (ORS)", "body": "Crucial combination. ORS replaces fluids, loperamide reduces stool frequency." }
+    ]
+  },
+  "sucralfate": {
+    "name": "Sucralfate",
+    "class": "Cytoprotective agent",
+    "route": "Oral",
+    "standard_dose": "1 g four times daily (on empty stomach, 1hr before meals and at bedtime)",
+    "indication": "Gastric and duodenal ulcer disease, prevention of stress ulcers.",
+    "contraindications": [
+      { "type": "absolute", "text": "Severe renal impairment (accumulation of aluminium)" },
+      { "type": "caution", "text": "Constipation (very common side effect)" },
+      { "type": "caution", "text": "Dialysis patients" }
+    ],
+    "side_effects": ["Constipation", "Dry mouth", "Nausea", "Flatulence", "Dizziness"],
+    "interactions": [
+      { "type": "warn", "drug": "Sucralfate + Fluoroquinolones (e.g., Ciprofloxacin)", "body": "Sucralfate severely chelates and prevents absorption of fluoroquinolones. Separate by at least 2 hours." },
+      { "type": "warn", "drug": "Sucralfate + Phenytoin", "body": "Reduces phenytoin absorption. Separate doses by 2 hours." },
+      { "type": "ok", "drug": "Sucralfate + Omeprazole", "body": "Synergistic ulcer healing. Separate doses as sucralfate works best in acidic pH." }
+    ]
+  },
+  "clotrimazole": {
+    "name": "Clotrimazole",
+    "class": "Imidazole antifungal",
+    "route": "Topical / Vaginal / Oral (troche)",
+    "standard_dose": "1% cream BD-TDS / 500mg pessary single dose",
+    "indication": "Fungal skin infections (ringworm, athlete's foot), vaginal candidiasis, oral thrush.",
+    "contraindications": [
+      { "type": "absolute", "text": "Known hypersensitivity to imidazoles" },
+      { "type": "caution", "text": "First trimester pregnancy (vaginal use — avoid applicator)" }
+    ],
+    "side_effects": ["Local skin irritation", "Redness", "Burning", "Stinging", "Allergic contact dermatitis"],
+    "interactions": [
+      { "type": "warn", "drug": "Clotrimazole + Warfarin (Vaginal use)", "body": "Even vaginal clotrimazole can systemically inhibit CYP2C9, increasing INR and bleeding risk. Rare but documented." },
+      { "type": "ok", "drug": "Clotrimazole + Oral Steroids", "body": "Safe to combine for inflammatory fungal skin conditions (e.g., severe tinea with eczema)." }
+    ]
+  },
+  "betamethasone": {
+    "name": "Betamethasone",
+    "class": "Topical/Systemic Corticosteroid (Potent)",
+    "route": "Topical / Oral / IM",
+    "standard_dose": "0.05-0.1% cream BD (topical) / 0.5-5mg oral (systemic)",
+    "indication": "Severe inflammatory skin conditions (eczema, psoriasis), allergic reactions, fetal lung maturity (IM).",
+    "contraindications": [
+      { "type": "absolute", "text": "Topical: Rosacea, perioral dermatitis, viral skin infections (herpes, chickenpox)" },
+      { "type": "absolute", "text": "Systemic: Active systemic infection (unless on anti-infectives)" },
+      { "type": "caution", "text": "Thin skin areas (face, flexures) — risk of skin atrophy and striae" }
+    ],
+    "side_effects": ["Skin atrophy", "Striae", "Telangiectasia", "Acne", "Hirsutism", "Systemic absorption (if used on large areas)"],
+    "interactions": [
+      { "type": "ok", "drug": "Betamethasone + Clotrimazole", "body": "Very common fixed-dose combination cream in India (e.g., Candid-B). Steroid reduces inflammation, antifungal kills fungus." },
+      { "type": "warn", "drug": "Betamethasone + Salicylic acid", "body": "Salicylic acid enhances steroid penetration. Useful but increases risk of systemic steroid effects." }
+    ]
+  },
+  "hydroxychloroquine": {
+    "name": "Hydroxychloroquine",
+    "class": "Disease-modifying antirheumatic drug (DMARD) / Antimalarial",
+    "route": "Oral",
+    "standard_dose": "200–400 mg daily (max 5mg/kg/day)",
+    "indication": "Rheumatoid arthritis, systemic lupus erythematosus (SLE). Historically malaria prophylaxis.",
+    "contraindications": [
+      { "type": "absolute", "text": "Retinopathy (pre-existing macular disease)" },
+      { "type": "absolute", "text": "G6PD deficiency (haemolysis risk)" },
+      { "type": "caution", "text": "Hepatic or renal impairment" },
+      { "type": "caution", "text": "Prolonged QT interval" }
+    ],
+    "side_effects": ["Retinal toxicity (requires annual eye screening)", "Nausea", "Diarrhoea", "Headache", "Skin rash", "Bluish-grey skin pigmentation", "Cardiomyopathy (rare)"],
+    "interactions": [
+      { "type": "danger", "drug": "Hydroxychloroquine + Digoxin", "body": "Increases plasma digoxin levels, risking digoxin toxicity. Reduce digoxin dose and monitor levels." },
+      { "type": "warn", "drug": "Hydroxychloroquine + Antacids", "body": "Antacids reduce absorption. Separate by at least 4 hours." },
+      { "type": "ok", "drug": "Hydroxychloroquine + Methotrexate", "body": "Standard DMARD combination for RA. Safe, but monitor LFTs and blood counts." }
+    ]
+  },
+  "sildenafil": {
+    "name": "Sildenafil",
+    "class": "Phosphodiesterase type 5 (PDE5) inhibitor",
+    "route": "Oral",
+    "standard_dose": "25–100 mg as needed (1 hour before sexual activity)",
+    "indication": "Erectile dysfunction, pulmonary arterial hypertension (Revatio).",
+    "contraindications": [
+      { "type": "absolute", "text": "Concurrent use of nitrates (e.g., GTN, Isosorbide mononitrate) — fatal hypotension" },
+      { "type": "absolute", "text": "Severe hepatic impairment" },
+      { "type": "absolute", "text": "Recent stroke or myocardial infarction" },
+      { "type": "caution", "text": "Anatomical deformation of penis" },
+      { "type": "caution", "text": "Hypotension (BP <90/50)" }
+    ],
+    "side_effects": ["Headache", "Flushing", "Dyspepsia", "Nasal congestion", "Visual disturbances (blue tint)", "Priapism (rare)"],
+    "interactions": [
+      { "type": "danger", "drug": "Sildenafil + Glyceryl Trinitrate (GTN)", "body": "Profound, potentially fatal hypotension. Strict contraindication. Do not give GTN for 24hrs after sildenafil." },
+      { "type": "warn", "drug": "Sildenafil + Alpha-blockers (e.g., Tamsulosin)", "body": "Additive hypotension. Ensure patient is hemodynamically stable on alpha-blocker before starting sildenafil." },
+      { "type": "ok", "drug": "Sildenafil + Amlodipine", "body": "Safe. Mild additive hypotension but generally well tolerated." }
+    ]
+  },
+  "prednisolone": {
+    "name": "Prednisolone",
+    "class": "Systemic Corticosteroid",
+    "route": "Oral / IV / IM",
+    "standard_dose": "5–60 mg daily (highly variable by condition)",
+    "indication": "Severe asthma/COPD exacerbations, autoimmune diseases, inflammatory bowel disease, malignancy, severe allergic reactions.",
+    "contraindications": [
+      { "type": "absolute", "text": "Systemic infection (unless specific anti-infective therapy given)" },
+      { "type": "absolute", "text": "Live vaccines (immunosuppression risk)" },
+      { "type": "caution", "text": "Diabetes mellitus — worsens hyperglycaemia" },
+      { "type": "caution", "text": "Osteoporosis" },
+      { "type": "caution", "text": "Psychiatric history — can cause steroid psychosis" }
+    ],
+    "side_effects": ["Hyperglycaemia", "Weight gain", "Fluid retention", "Osteoporosis", "Adrenal suppression", "Mood changes", "Increased infection risk", "Cataracts"],
+    "interactions": [
+      { "type": "warn", "drug": "Prednisolone + NSAIDs", "body": "Increased risk of GI bleeding and ulceration. Prescribe PPI if combination necessary." },
+      { "type": "warn", "drug": "Prednisolone + Rifampicin", "body": "Rifampicin is a potent CYP3A4 inducer, drastically lowering prednisolone levels. May need to double the steroid dose." },
+      { "type": "ok", "drug": "Prednisolone + Salbutamol", "body": "Standard acute asthma regimen. Steroid reduces inflammation, salbutamol provides bronchodilation." }
+    ]
+  },
+  "levetiracetam": {
+    "name": "Levetiracetam",
+    "class": "Antiepileptic drug",
+    "route": "Oral / IV",
+    "standard_dose": "500 mg twice daily (titrate up to max 3g/day)",
+    "indication": "Focal seizures, generalized tonic-clonic seizures, myoclonic seizures. First-line due to lack of drug interactions.",
+    "contraindications": [
+      { "type": "absolute", "text": "Hypersensitivity" },
+      { "type": "caution", "text": "Renal impairment — requires dose reduction" },
+      { "type": "caution", "text": "Psychiatric history — risk of severe behavioral changes, depression, suicidal ideation" }
+    ],
+    "side_effects": ["Somnolence", "Dizziness", "Fatigue", "Irritability", "Aggression", "Depression", "Nausea"],
+    "interactions": [
+      { "type": "ok", "drug": "Levetiracetam + OCPs", "body": "No interaction. Levetiracetam does not induce CYP enzymes, unlike many older antiepileptics." },
+      { "type": "ok", "drug": "Levetiracetam + Warfarin", "body": "No significant pharmacokinetic interaction." },
+      { "type": "warn", "drug": "Levetiracetam + Alcohol", "body": "May increase CNS depression and adverse effects." }
+    ]
+  },
+  "phenytoin": {
+    "name": "Phenytoin",
+    "class": "Antiepileptic drug (Hydantoin)",
+    "route": "Oral / IV",
+    "standard_dose": "200–400 mg daily (narrow therapeutic index, requires TDM)",
+    "indication": "Tonic-clonic seizures (grand mal), status epilepticus (IV), trigeminal neuralgia.",
+    "contraindications": [
+      { "type": "absolute", "text": "Sinus bradycardia, SA block, second/third degree heart block (IV use)" },
+      { "type": "absolute", "text": "History of Stevens-Johnson syndrome (SJS) with phenytoin" },
+      { "type": "caution", "text": "Asian ancestry — higher risk of HLA-B*1502 allele associated with SJS/TEN. Screen if possible." },
+      { "type": "caution", "text": "Hepatic impairment" }
+    ],
+    "side_effects": ["Gingival hyperplasia", "Hirsutism", "Ataxia", "Nystagmus", "Diplopia", "Osteomalacia", "Stevens-Johnson syndrome", "Folate deficiency"],
+    "interactions": [
+      { "type": "danger", "drug": "Phenytoin + Warfarin", "body": "Highly unpredictable. Phenytoin is a CYP inducer (decreases INR) but also displaces warfarin from proteins (increases INR). Extremely hard to manage." },
+      { "type": "warn", "drug": "Phenytoin + Azoles (Fluconazole)", "body": "Azoles inhibit CYP2C9/3A4, stopping phenytoin metabolism, leading to rapid, fatal phenytoin toxicity." },
+      { "type": "warn", "drug": "Phenytoin + OCPs", "body": "Phenytoin induces CYP enzymes, rendering combined oral contraceptive pills ineffective. Advise alternative contraception." }
+    ]
+  },
+  "ferrous_fumarate": {
+    "name": "Ferrous Fumarate",
+    "class": "Iron supplement",
+    "route": "Oral",
+    "standard_dose": "200–300 mg twice daily (between meals)",
+    "indication": "Iron deficiency anaemia (very high prevalence in Indian women and children).",
+    "contraindications": [
+      { "type": "absolute", "text": "Haemochromatosis" },
+      { "type": "absolute", "text": "Haemosiderosis" },
+      { "type": "absolute", "text": "Iron overload syndromes" },
+      { "type": "caution", "text": "GI ulcers — oral iron exacerbates irritation" }
+    ],
+    "side_effects": ["Constipation", "Dark stools (benign)", "Nausea", "Abdominal pain", "Diarrhoea"],
+    "interactions": [
+      { "type": "warn", "drug": "Ferrous Fumarate + Tetracyclines (Doxycycline)", "body": "Iron chelates tetracyclines in the gut, preventing absorption. Separate by at least 2-3 hours." },
+      { "type": "warn", "drug": "Ferrous Fumarate + Thyroxine (Levothyroxine)", "body": "Iron drastically reduces thyroxine absorption. Separate by at least 4 hours." },
+      { "type": "ok", "drug": "Ferrous Fumarate + Vitamin C", "body": "Vitamin C (ascorbic acid) enhances iron absorption. Beneficial combination." }
+    ]
+  },
+  "folic_acid": {
+    "name": "Folic Acid",
+    "class": "Vitamin (Vitamin B9)",
+    "route": "Oral",
+    "standard_dose": "400 mcg daily (prophylaxis) / 5 mg daily (treatment of deficiency)",
+    "indication": "Prevention of neural tube defects in pregnancy, megaloblastic anaemia due to folate deficiency.",
+    "contraindications": [
+      { "type": "absolute", "text": "Pernicious anaemia (will treat anaemia but mask neuropathy progression)" },
+      { "type": "caution", "text": "B12 deficiency must be ruled out before treating anaemia with folate" }
+    ],
+    "side_effects": ["Generally non-toxic", "Rare: GI upset", "Anaphylaxis (IV use only)"],
+    "interactions": [
+      { "type": "warn", "drug": "Folic Acid + Phenytoin", "body": "Folic acid can reduce phenytoin serum levels, leading to loss of seizure control. Monitor phenytoin levels." },
+      { "type": "warn", "drug": "Folic Acid + Methotrexate", "body": "Folic acid is an antagonist to methotrexate. Do not take on the same day as MTX (follow specific rheumatology protocols, usually given on non-MTX days)." },
+      { "type": "ok", "drug": "Folic Acid + Ferrous Fumarate", "body": "Standard combination for anaemia in pregnancy in India." }
+    ]
+  },
+  "alprazolam": {
+    "name": "Alprazolam",
+    "class": "Short-acting Benzodiazepine",
+    "route": "Oral",
+    "standard_dose": "0.25–0.5 mg two to three times daily (max 4mg/day)",
+    "indication": "Anxiety disorders, panic disorder. Highly misused/over-prescribed for sleep in India.",
+    "contraindications": [
+      { "type": "absolute", "text": "Myasthenia gravis" },
+      { "type": "absolute", "text": "Severe respiratory insufficiency" },
+      { "type": "absolute", "text": "Sleep apnoea" },
+      { "type": "absolute", "text": "Acute narrow-angle glaucoma" },
+      { "type": "caution", "text": "High addiction potential — prescribe strictly short-term (2-4 weeks)" }
+    ],
+    "side_effects": ["Sedation", "Drowsiness", "Lightheadedness", "Confusion", "Cognitive impairment", "Severe dependence/withdrawal"],
+    "interactions": [
+      { "type": "danger", "drug": "Alprazolam + Opioids (e.g., Tramadol)", "body": "Profound CNS and respiratory depression. High risk of coma and death." },
+      { "type": "warn", "drug": "Alprazolam + Itraconazole/Ketoconazole", "body": "Antifungals inhibit alprazolam metabolism, causing severe, prolonged sedation." },
+      { "type": "ok", "drug": "Alprazolam + Escitalopram", "body": "Common combination for panic disorder. Escitalopram allows tapering off the benzodiazepine." }
+    ]
+  },
+  "diltiazem": {
+    "name": "Diltiazem",
+    "class": "Non-dihydropyridine Calcium Channel Blocker",
+    "route": "Oral / IV",
+    "standard_dose": "60–120 mg three times daily (immediate release) / 180–360 mg once daily (extended release)",
+    "indication": "Hypertension, angina, rate control for atrial fibrillation (AF).",
+    "contraindications": [
+      { "type": "absolute", "text": "Second or third-degree heart block (without pacemaker)" },
+      { "type": "absolute", "text": "Sick sinus syndrome" },
+      { "type": "absolute", "text": "Severe heart failure with reduced ejection fraction" },
+      { "type": "absolute", "text": "IV use with beta-blockers" },
+      { "type": "caution", "text": "Hepatic impairment" }
+    ],
+    "side_effects": ["Bradycardia", "Hypotension", "Peripheral oedema", "Flushing", "Dizziness", "Constipation"],
+    "interactions": [
+      { "type": "danger", "drug": "Diltiazem + Metoprolol/Bisoprolol", "body": "Severe risk of bradycardia and heart block. Avoid IV diltiazem with oral beta-blockers." },
+      { "type": "warn", "drug": "Diltiazem + Simvastatin", "body": "Diltiazem strongly inhibits CYP3A4, increasing simvastatin levels and myopathy risk. Limit simvastatin to 10mg/day." },
+      { "type": "ok", "drug": "Diltiazem + Aspirin", "body": "No significant interaction. Safe to co-prescribe." }
+    ]
+  },
+  "cephalexin": {
+    "name": "Cephalexin",
+    "class": "First-generation Cephalosporin antibiotic",
+    "route": "Oral",
+    "standard_dose": "250–500 mg four times daily",
+    "indication": "Skin and soft tissue infections, UTIs, osteomyelitis, respiratory tract infections.",
+    "contraindications": [
+      { "type": "absolute", "text": "Known hypersensitivity to cephalosporins" },
+      { "type": "caution", "text": "Penicillin allergy — 1-2% cross-reactivity risk" },
+      { "type": "caution", "text": "Renal impairment — dose adjustment required" }
+    ],
+    "side_effects": ["Diarrhoea", "Nausea", "Vomiting", "Dyspepsia", "Skin rash", "Urticaria", "C. difficile colitis"],
+    "interactions": [
+      { "type": "warn", "drug": "Cephalexin + Metformin", "body": "Cephalexin can increase metformin absorption/plasma levels. Monitor blood glucose." },
+      { "type": "ok", "drug": "Cephalexin + Probenecid", "body": "Probenecid blocks renal excretion of cephalexin, increasing its levels. Sometimes used intentionally but monitor for toxicity." },
+      { "type": "ok", "drug": "Cephalexin + Ibuprofen", "body": "No significant pharmacokinetic interaction." }
+    ]
+  },
+  "nitroglycerin": {
+    "name": "Glyceryl Trinitrate (GTN)",
+    "class": "Nitrate vasodilator",
+    "route": "Sublingual / Transdermal / IV",
+    "standard_dose": "0.3–0.5 mg SL (acute angina) / 5-200 mcg/min IV",
+    "indication": "Acute angina pectoris, acute pulmonary oedema, stable angina prophylaxis.",
+    "contraindications": [
+      { "type": "absolute", "text": "Concurrent use of PDE5 inhibitors (e.g., Sildenafil) within 24-48 hrs" },
+      { "type": "absolute", "text": "Severe aortic stenosis" },
+      { "type": "absolute", "text": "Hypertrophic obstructive cardiomyopathy (HOCM)" },
+      { "type": "caution", "text": "Right ventricular infarction — can cause severe hypotension" }
+    ],
+    "side_effects": ["Severe throbbing headache", "Flushing", "Dizziness", "Reflex tachycardia", "Severe hypotension", "Tolerance (with transdermal/continuous use)"],
+    "interactions": [
+      { "type": "danger", "drug": "GTN + Sildenafil/Tadalafil", "body": "Sudden, profound, potentially fatal hypotension. Do not give nitrates within 24hrs of sildenafil (36hrs for tadalafil)." },
+      { "type": "warn", "drug": "GTN + Alcohol", "body": "Additive vasodilation leading to severe hypotension and syncope." },
+      { "type": "ok", "drug": "GTN + Aspirin", "body": "Standard acute coronary syndrome combination." }
+    ]
+  },
+  "warfarin": {
+    "name": "Warfarin",
+    "class": "Vitamin K Antagonist (Oral Anticoagulant)",
+    "route": "Oral",
+    "standard_dose": "Variable (titrated to INR, usually 2-10mg daily, target INR 2-3)",
+    "indication": "Atrial fibrillation, mechanical heart valves, DVT/PE treatment and prevention.",
+    "contraindications": [
+      { "type": "absolute", "text": "Active bleeding" },
+      { "type": "absolute", "text": "Severe hepatic disease" },
+      { "type": "absolute", "text": "Severe hypertension" },
+      { "type": "absolute", "text": "Pregnancy (teratogenic)" },
+      { "type": "caution", "text": "Poor INR compliance / erratic diet" },
+      { "type": "caution", "text": "Elderly with high fall risk" }
+    ],
+    "side_effects": ["Bleeding (any site)", "Bruising", "Hair loss", "Skin necrosis (rare, early use)", "Purple toe syndrome"],
+    "interactions": [
+      { "type": "warn", "drug": "Warfarin + Amiodarone", "body": "Amiodarone massively inhibits warfarin metabolism. Reduce warfarin dose by 30-50% when starting amiodarone. Monitor INR closely." },
+      { "type": "warn", "drug": "Warfarin + Vitamin K rich foods (Spinach, Green leafy veg)", "body": "Sudden dietary changes in Vitamin K will destabilize INR. Advise patient to keep diet consistent, not avoid greens." },
+      { "type": "danger", "drug": "Warfarin + NSAIDs/Aspirin", "body": "Major increase in bleeding risk, particularly GI bleeding. Avoid if possible." }
+    ]
+  }
+
+}
