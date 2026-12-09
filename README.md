@@ -32,7 +32,13 @@ Look up a medicine to see dosage guidance, side effects, safety warnings and pos
 ## How it works
 
 MedSim uses a three-tier setup: a React frontend, a FastAPI backend and a MongoDB database.
-
+```mermaid
+flowchart LR
+    A[React web dashboard] -->|REST API| B[FastAPI backend]
+    B --> C[(MongoDB Atlas)]
+    B --> D[Groq: Llama 3.3 70B]
+    A --> E[Web Speech API]
+```
 - The frontend has the dashboard, the case simulator, the emergency trainer with its live timer, the Intern Log with progress tracking, and the medicine checker.
 - The backend serves the cases, checks answers, runs the emergency timer, scores each session, saves to the Intern Log and answers medicine safety queries.
 - The database stores the clinical cases, the medicine data, each student's Intern Log and their session history.
